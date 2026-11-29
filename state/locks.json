@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T16:35:24.449Z",
+  "updated_at": "2026-11-29T16:36:52.422Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1838,6 +1838,16 @@
           "locked_fp": 39.5,
           "game_date": "2026-11-23",
           "locked_at": "2026-11-24T17:16:20.399Z"
+        },
+        "2772": {
+          "player_id": "2772",
+          "player_name": "Ajay Mitchell",
+          "canonical_name": "ajay mitchell",
+          "roster_slot": "F",
+          "slot_index": 5,
+          "locked_fp": 23,
+          "game_date": "2026-11-28",
+          "locked_at": "2026-11-29T16:36:52.422Z"
         }
       },
       "history": {
