@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T16:33:35.461Z",
+  "updated_at": "2026-11-29T16:35:00.280Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -286,6 +286,16 @@
     "1415801499308580864": {
       "schedule_week": 6,
       "locks": {
+        "1717": {
+          "player_id": "1717",
+          "player_name": "Fred VanVleet",
+          "canonical_name": "fred vanvleet",
+          "roster_slot": "G",
+          "slot_index": 2,
+          "locked_fp": 18.5,
+          "game_date": "2026-11-28",
+          "locked_at": "2026-11-29T16:35:00.280Z"
+        },
         "1883": {
           "player_id": "1883",
           "player_name": "Wendell Carter Jr.",
