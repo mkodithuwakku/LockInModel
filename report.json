@@ -1,10 +1,10 @@
 {
   "mode": "live",
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T13:57:18.773462+00:00",
+  "generated_at": "2026-11-29T16:01:16.908952+00:00",
   "notice": "Daily snapshot from your Mac, with catch-up after wake. Reload checks the published report; manage locks in Sleeper.",
   "refresh_status": "failed",
-  "publication_id": "3f8f5e7211454f7e86150b037025e51e",
+  "publication_id": "bb897ec38d06499b90ce26f22f1283bb",
   "schema_version": 1,
   "sleeper": {},
   "dataset": {},
@@ -724,7 +724,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -1019,7 +1019,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "Out",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -1118,7 +1118,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -1271,7 +1271,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -1431,6 +1431,7 @@
           "player_id": null,
           "nba_team": "BKN",
           "positions": [
+            "SF",
             "SG"
           ],
           "injury_status": null,
@@ -1454,7 +1455,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "GTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -1465,7 +1466,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -1583,7 +1584,7 @@
             "C",
             "PF"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -1999,7 +2000,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -2042,7 +2043,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -2264,7 +2265,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -2742,7 +2743,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -2763,7 +2764,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -2773,7 +2774,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -2858,7 +2859,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -2922,7 +2923,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "GTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -3075,7 +3076,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -3221,7 +3222,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "GTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -3362,7 +3363,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -3373,7 +3374,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -3383,7 +3384,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "Out",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -3727,7 +3728,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -4664,7 +4665,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -6118,7 +6119,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -6492,7 +6493,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -9024,7 +9025,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -9439,7 +9440,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -11745,7 +11746,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -12557,7 +12558,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -13108,7 +13109,7 @@
           "positions": [
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -14138,7 +14139,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -14888,7 +14889,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -15862,7 +15863,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -16999,7 +17000,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -18053,7 +18054,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:54.406943+00:00"
         },
         {
@@ -18569,7 +18570,7 @@
             "C",
             "PF"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -19224,7 +19225,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "Out",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -19366,7 +19367,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -19431,7 +19432,7 @@
             "C",
             "PF"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -19658,6 +19659,7 @@
           "player_id": null,
           "nba_team": "BKN",
           "positions": [
+            "SF",
             "SG"
           ],
           "injury_status": null,
@@ -19681,7 +19683,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "GTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -19692,7 +19694,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -19842,7 +19844,7 @@
             "C",
             "PF"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -20313,7 +20315,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -20356,7 +20358,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -20600,7 +20602,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -20622,7 +20624,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -20852,7 +20854,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -21175,7 +21177,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -21196,7 +21198,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -21206,7 +21208,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -21216,7 +21218,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -21335,7 +21337,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -21400,7 +21402,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "GTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -21585,7 +21587,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -21742,7 +21744,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "GTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -21794,7 +21796,8 @@
           "player_id": "1630703",
           "nba_team": "POR",
           "positions": [
-            "PG"
+            "PG",
+            "SG"
           ],
           "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
@@ -21893,7 +21896,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -21904,7 +21907,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -21914,7 +21917,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "Out",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -22313,7 +22316,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -22323,7 +22326,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -23270,7 +23273,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -24713,7 +24716,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -25076,7 +25079,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -27608,7 +27611,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -28023,7 +28026,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -30329,7 +30332,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -31141,7 +31144,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -31692,7 +31695,7 @@
           "positions": [
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -32722,7 +32725,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -33472,7 +33475,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -34446,7 +34449,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -35583,7 +35586,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -36637,7 +36640,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:37:57.848663+00:00"
         },
         {
@@ -37301,7 +37304,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -37574,7 +37577,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "Out",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -37682,7 +37685,7 @@
             "C",
             "PF"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -37888,6 +37891,7 @@
           "player_id": null,
           "nba_team": "BKN",
           "positions": [
+            "SF",
             "SG"
           ],
           "injury_status": null,
@@ -38008,7 +38012,7 @@
             "C",
             "PF"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -38381,7 +38385,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -39001,7 +39005,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -39022,7 +39026,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -39107,7 +39111,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -39171,7 +39175,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "GTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -39439,7 +39443,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "GTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -39546,7 +39550,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -39557,7 +39561,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -39567,7 +39571,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "Out",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -39899,7 +39903,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -40792,7 +40796,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -42224,7 +42228,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -42587,7 +42591,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -45119,7 +45123,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -45523,7 +45527,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -47797,7 +47801,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -48576,7 +48580,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -49117,7 +49121,7 @@
           "positions": [
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -50136,7 +50140,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -50886,7 +50890,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -51838,7 +51842,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -52964,7 +52968,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -54018,7 +54022,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:01.325783+00:00"
         },
         {
@@ -55153,7 +55157,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "Out",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -55295,7 +55299,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -55369,7 +55373,7 @@
             "C",
             "PF"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -55596,6 +55600,7 @@
           "player_id": null,
           "nba_team": "BKN",
           "positions": [
+            "SF",
             "SG"
           ],
           "injury_status": null,
@@ -55619,7 +55624,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -55769,7 +55774,7 @@
             "C",
             "PF"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -56218,7 +56223,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -56261,7 +56266,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -56504,7 +56509,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -56515,7 +56520,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -57036,7 +57041,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -57057,7 +57062,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -57067,7 +57072,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -57077,7 +57082,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -57196,7 +57201,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -57281,7 +57286,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "GTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -57477,7 +57482,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -57634,7 +57639,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "GTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -57686,7 +57691,8 @@
           "player_id": "1630703",
           "nba_team": "POR",
           "positions": [
-            "PG"
+            "PG",
+            "SG"
           ],
           "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
@@ -57774,7 +57780,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -57785,7 +57791,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -57795,7 +57801,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "Out",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -58172,7 +58178,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -58182,7 +58188,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -59139,7 +59145,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -60593,7 +60599,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -60967,7 +60973,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -63499,7 +63505,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -63914,7 +63920,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -66220,7 +66226,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -67032,7 +67038,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -67583,7 +67589,7 @@
           "positions": [
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -68613,7 +68619,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -69363,7 +69369,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -70337,7 +70343,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -71474,7 +71480,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -72528,7 +72534,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:04.838955+00:00"
         },
         {
@@ -73270,7 +73276,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "Out",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -73451,6 +73457,7 @@
           "player_id": null,
           "nba_team": "BKN",
           "positions": [
+            "SF",
             "SG"
           ],
           "injury_status": null,
@@ -73723,7 +73730,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -74115,7 +74122,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -74178,7 +74185,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -74628,7 +74635,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -75522,7 +75529,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -76976,7 +76983,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -77339,7 +77346,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -79859,7 +79866,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -80263,7 +80270,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -82558,7 +82565,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -83348,7 +83355,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -83899,7 +83906,7 @@
           "positions": [
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -84907,7 +84914,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -85657,7 +85664,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -86631,7 +86638,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -87746,7 +87753,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -88800,7 +88807,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-11-28T19:38:08.335501+00:00"
         },
         {
@@ -88945,7 +88952,7 @@
       "message": "Scheduled refresh failed. Saved rosters may be out of date; lock and pickup recommendations are withheld. The next scheduled run will try again."
     }
   ],
-  "published_at": "2026-11-29T13:09:47.412541+00:00",
+  "published_at": "2026-11-29T14:54:58.688476+00:00",
   "portraits": [
     "1627749",
     "1628378",
