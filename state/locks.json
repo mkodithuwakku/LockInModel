@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T15:46:27.020Z",
+  "updated_at": "2026-12-02T15:46:45.318Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -886,6 +886,16 @@
     "1417002266736513024": {
       "schedule_week": 7,
       "locks": {
+        "1350": {
+          "player_id": "1350",
+          "player_name": "Rudy Gobert",
+          "canonical_name": "rudy gobert",
+          "roster_slot": "C",
+          "slot_index": 8,
+          "locked_fp": 40.09,
+          "game_date": "2026-12-01",
+          "locked_at": "2026-12-02T15:46:45.318Z"
+        },
         "1945": {
           "player_id": "1945",
           "player_name": "Trae Young",
