@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T15:44:14.583Z",
+  "updated_at": "2026-12-02T15:44:37.157Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -28,6 +28,16 @@
           "locked_fp": 28,
           "game_date": "2026-12-01",
           "locked_at": "2026-12-02T15:44:14.583Z"
+        },
+        "2492": {
+          "player_id": "2492",
+          "player_name": "Dominick Barlow",
+          "canonical_name": "dominick barlow",
+          "roster_slot": "C",
+          "slot_index": 4,
+          "locked_fp": 24,
+          "game_date": "2026-12-01",
+          "locked_at": "2026-12-02T15:44:37.157Z"
         }
       },
       "history": {
