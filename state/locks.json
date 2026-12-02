@@ -1,14 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T15:12:49.482Z",
+  "updated_at": "2026-12-02T15:44:04.792Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
       "locks": {}
     },
     "1415115155703926784": {
-      "schedule_week": 6,
-      "locks": {},
+      "schedule_week": 7,
+      "locks": {
+        "2095": {
+          "player_id": "2095",
+          "player_name": "Luguentz Dort",
+          "canonical_name": "luguentz dort",
+          "roster_slot": "SF",
+          "slot_index": 2,
+          "locked_fp": 19.5,
+          "game_date": "2026-12-01",
+          "locked_at": "2026-12-02T15:44:04.792Z"
+        }
+      },
       "history": {
         "1": {
           "schedule_week": 1,
