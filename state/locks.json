@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T16:28:42.278Z",
+  "updated_at": "2026-12-03T16:30:46.705Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1560,6 +1560,16 @@
     "1417213338928078848": {
       "schedule_week": 7,
       "locks": {
+        "2029": {
+          "player_id": "2029",
+          "player_name": "P.J. Washington",
+          "canonical_name": "p.j. washington",
+          "roster_slot": "SF",
+          "slot_index": 3,
+          "locked_fp": 24.5,
+          "game_date": "2026-12-02",
+          "locked_at": "2026-12-03T16:30:46.705Z"
+        },
         "2136": {
           "player_id": "2136",
           "player_name": "Onyeka Okongwu",
