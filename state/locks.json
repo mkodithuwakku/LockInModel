@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T16:28:06.197Z",
+  "updated_at": "2026-12-03T16:28:08.187Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -9,6 +9,16 @@
     "1415115155703926784": {
       "schedule_week": 7,
       "locks": {
+        "2029": {
+          "player_id": "2029",
+          "player_name": "P.J. Washington",
+          "canonical_name": "p.j. washington",
+          "roster_slot": "C",
+          "slot_index": 4,
+          "locked_fp": 24.5,
+          "game_date": "2026-12-02",
+          "locked_at": "2026-12-03T16:28:08.187Z"
+        },
         "2095": {
           "player_id": "2095",
           "player_name": "Luguentz Dort",
