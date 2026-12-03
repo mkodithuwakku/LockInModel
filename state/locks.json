@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T16:25:19.807Z",
+  "updated_at": "2026-12-03T16:26:20.615Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -322,6 +322,16 @@
     "1415801499308580864": {
       "schedule_week": 7,
       "locks": {
+        "2275": {
+          "player_id": "2275",
+          "player_name": "Day'Ron Sharpe",
+          "canonical_name": "day'ron sharpe",
+          "roster_slot": "UTIL",
+          "slot_index": 9,
+          "locked_fp": 23.5,
+          "game_date": "2026-12-02",
+          "locked_at": "2026-12-03T16:26:20.615Z"
+        },
         "2289": {
           "player_id": "2289",
           "player_name": "Scottie Barnes",
