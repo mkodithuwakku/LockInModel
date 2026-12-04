@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T16:30:46.705Z",
+  "updated_at": "2026-12-04T15:57:37.177Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -342,6 +342,16 @@
     "1415801499308580864": {
       "schedule_week": 7,
       "locks": {
+        "1846": {
+          "player_id": "1846",
+          "player_name": "Bam Adebayo",
+          "canonical_name": "bam adebayo",
+          "roster_slot": "F",
+          "slot_index": 5,
+          "locked_fp": 46.5,
+          "game_date": "2026-12-03",
+          "locked_at": "2026-12-04T15:57:37.177Z"
+        },
         "2275": {
           "player_id": "2275",
           "player_name": "Day'Ron Sharpe",
