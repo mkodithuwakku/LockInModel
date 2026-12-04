@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T15:58:19.315Z",
+  "updated_at": "2026-12-04T15:59:28.710Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2052,6 +2052,16 @@
           "locked_fp": 28.5,
           "game_date": "2026-11-30",
           "locked_at": "2026-12-01T15:12:49.482Z"
+        },
+        "2029": {
+          "player_id": "2029",
+          "player_name": "P.J. Washington",
+          "canonical_name": "p.j. washington",
+          "roster_slot": "UTIL",
+          "slot_index": 7,
+          "locked_fp": 24.5,
+          "game_date": "2026-12-02",
+          "locked_at": "2026-12-04T15:59:28.710Z"
         },
         "2289": {
           "player_id": "2289",
