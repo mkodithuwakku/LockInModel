@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T15:59:51.062Z",
+  "updated_at": "2026-12-04T16:00:01.959Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2043,6 +2043,16 @@
     "1419800258463969280": {
       "schedule_week": 7,
       "locks": {
+        "1054": {
+          "player_id": "1054",
+          "player_name": "Kyrie Irving",
+          "canonical_name": "kyrie irving",
+          "roster_slot": "SG",
+          "slot_index": 1,
+          "locked_fp": 22.5,
+          "game_date": "2026-12-02",
+          "locked_at": "2026-12-04T16:00:01.959Z"
+        },
         "1945": {
           "player_id": "1945",
           "player_name": "Trae Young",
