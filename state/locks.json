@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T15:59:40.946Z",
+  "updated_at": "2026-12-04T15:59:51.062Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2082,6 +2082,16 @@
           "locked_fp": 36.5,
           "game_date": "2026-12-01",
           "locked_at": "2026-12-02T15:54:30.426Z"
+        },
+        "4751": {
+          "player_id": "4751",
+          "player_name": "Derik Queen",
+          "canonical_name": "derik queen",
+          "roster_slot": "UTIL",
+          "slot_index": 9,
+          "locked_fp": 24,
+          "game_date": "2026-12-02",
+          "locked_at": "2026-12-04T15:59:51.062Z"
         }
       },
       "history": {
