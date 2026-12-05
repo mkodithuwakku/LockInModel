@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T15:33:54.479Z",
+  "updated_at": "2026-12-05T15:35:10.899Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1619,6 +1619,16 @@
           "locked_fp": 19,
           "game_date": "2026-12-03",
           "locked_at": "2026-12-04T15:58:19.315Z"
+        },
+        "2494": {
+          "player_id": "2494",
+          "player_name": "Julian Champagnie",
+          "canonical_name": "julian champagnie",
+          "roster_slot": "UTIL",
+          "slot_index": 8,
+          "locked_fp": 19,
+          "game_date": "2026-12-04",
+          "locked_at": "2026-12-05T15:35:10.899Z"
         },
         "2577": {
           "player_id": "2577",
