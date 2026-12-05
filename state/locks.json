@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T15:35:10.899Z",
+  "updated_at": "2026-12-05T15:36:16.830Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2122,6 +2122,16 @@
           "locked_fp": 36.5,
           "game_date": "2026-12-01",
           "locked_at": "2026-12-02T15:54:30.426Z"
+        },
+        "2299": {
+          "player_id": "2299",
+          "player_name": "Aaron Wiggins",
+          "canonical_name": "aaron wiggins",
+          "roster_slot": "G",
+          "slot_index": 2,
+          "locked_fp": 22,
+          "game_date": "2026-12-04",
+          "locked_at": "2026-12-05T15:36:16.830Z"
         },
         "4751": {
           "player_id": "4751",
