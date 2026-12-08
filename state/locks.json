@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T16:16:34.378Z",
+  "updated_at": "2026-12-08T17:49:01.082Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -8,58 +8,7 @@
     },
     "1415115155703926784": {
       "schedule_week": 7,
-      "locks": {
-        "2029": {
-          "player_id": "2029",
-          "player_name": "P.J. Washington",
-          "canonical_name": "p.j. washington",
-          "roster_slot": "C",
-          "slot_index": 4,
-          "locked_fp": 24.5,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-03T16:28:08.187Z"
-        },
-        "2095": {
-          "player_id": "2095",
-          "player_name": "Luguentz Dort",
-          "canonical_name": "luguentz dort",
-          "roster_slot": "SF",
-          "slot_index": 2,
-          "locked_fp": 19.5,
-          "game_date": "2026-12-01",
-          "locked_at": "2026-12-02T15:44:04.792Z"
-        },
-        "2136": {
-          "player_id": "2136",
-          "player_name": "Onyeka Okongwu",
-          "canonical_name": "onyeka okongwu",
-          "roster_slot": "PF",
-          "slot_index": 3,
-          "locked_fp": 28,
-          "game_date": "2026-12-01",
-          "locked_at": "2026-12-02T15:44:14.583Z"
-        },
-        "2449": {
-          "player_id": "2449",
-          "player_name": "Dyson Daniels",
-          "canonical_name": "dyson daniels",
-          "roster_slot": "PG",
-          "slot_index": 0,
-          "locked_fp": 25,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-03T16:28:06.197Z"
-        },
-        "2492": {
-          "player_id": "2492",
-          "player_name": "Dominick Barlow",
-          "canonical_name": "dominick barlow",
-          "roster_slot": "C",
-          "slot_index": 4,
-          "locked_fp": 24,
-          "game_date": "2026-12-01",
-          "locked_at": "2026-12-02T15:44:37.157Z"
-        }
-      },
+      "locks": {},
       "history": {
         "1": {
           "schedule_week": 1,
@@ -336,71 +285,77 @@
             }
           },
           "archived_at": "2026-12-01T15:08:08.195Z"
+        },
+        "7": {
+          "schedule_week": 7,
+          "locks": {
+            "2029": {
+              "player_id": "2029",
+              "player_name": "P.J. Washington",
+              "canonical_name": "p.j. washington",
+              "roster_slot": "C",
+              "slot_index": 4,
+              "locked_fp": 24.5,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-03T16:28:08.187Z"
+            },
+            "2095": {
+              "player_id": "2095",
+              "player_name": "Luguentz Dort",
+              "canonical_name": "luguentz dort",
+              "roster_slot": "SF",
+              "slot_index": 2,
+              "locked_fp": 19.5,
+              "game_date": "2026-12-01",
+              "locked_at": "2026-12-02T15:44:04.792Z"
+            },
+            "2136": {
+              "player_id": "2136",
+              "player_name": "Onyeka Okongwu",
+              "canonical_name": "onyeka okongwu",
+              "roster_slot": "PF",
+              "slot_index": 3,
+              "locked_fp": 28,
+              "game_date": "2026-12-01",
+              "locked_at": "2026-12-02T15:44:14.583Z"
+            },
+            "2449": {
+              "player_id": "2449",
+              "player_name": "Dyson Daniels",
+              "canonical_name": "dyson daniels",
+              "roster_slot": "PG",
+              "slot_index": 0,
+              "locked_fp": 25,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-03T16:28:06.197Z"
+            },
+            "2492": {
+              "player_id": "2492",
+              "player_name": "Dominick Barlow",
+              "canonical_name": "dominick barlow",
+              "roster_slot": "C",
+              "slot_index": 4,
+              "locked_fp": 24,
+              "game_date": "2026-12-01",
+              "locked_at": "2026-12-02T15:44:37.157Z"
+            }
+          },
+          "archived_at": "2026-12-08T17:49:01.082Z"
         }
       }
     },
     "1415801499308580864": {
-      "schedule_week": 7,
+      "schedule_week": 8,
       "locks": {
-        "1846": {
-          "player_id": "1846",
-          "player_name": "Bam Adebayo",
-          "canonical_name": "bam adebayo",
-          "roster_slot": "F",
-          "slot_index": 5,
-          "locked_fp": 46.5,
-          "game_date": "2026-12-03",
-          "locked_at": "2026-12-04T15:57:37.177Z"
-        },
-        "1997": {
-          "player_id": "1997",
-          "player_name": "Daniel Gafford",
-          "canonical_name": "daniel gafford",
-          "roster_slot": "UTIL",
-          "slot_index": 7,
-          "locked_fp": 49.5,
-          "game_date": "2026-12-04",
-          "locked_at": "2026-12-05T15:33:54.479Z"
-        },
-        "2275": {
-          "player_id": "2275",
-          "player_name": "Day'Ron Sharpe",
-          "canonical_name": "day'ron sharpe",
-          "roster_slot": "UTIL",
-          "slot_index": 9,
-          "locked_fp": 23.5,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-03T16:26:20.615Z"
-        },
         "2289": {
           "player_id": "2289",
           "player_name": "Scottie Barnes",
           "canonical_name": "scottie barnes",
-          "roster_slot": "PF",
-          "slot_index": 4,
-          "locked_fp": 40,
-          "game_date": "2026-12-01",
-          "locked_at": "2026-12-02T15:49:05.069Z"
-        },
-        "2303": {
-          "player_id": "2303",
-          "player_name": "Bones Hyland",
-          "canonical_name": "bones hyland",
-          "roster_slot": "SG",
-          "slot_index": 1,
-          "locked_fp": 27.5,
-          "game_date": "2026-12-01",
-          "locked_at": "2026-12-02T15:48:53.993Z"
-        },
-        "2711": {
-          "player_id": "2711",
-          "player_name": "Tristan da Silva",
-          "canonical_name": "tristan da silva",
-          "roster_slot": "F",
-          "slot_index": 5,
-          "locked_fp": 32,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-03T16:26:34.543Z"
+          "roster_slot": "SF",
+          "slot_index": 3,
+          "locked_fp": 52.5,
+          "game_date": "2026-12-07",
+          "locked_at": "2026-12-08T17:49:01.082Z"
         }
       },
       "history": {
@@ -909,6 +864,72 @@
             }
           },
           "archived_at": "2026-12-01T15:08:08.195Z"
+        },
+        "7": {
+          "schedule_week": 7,
+          "locks": {
+            "1846": {
+              "player_id": "1846",
+              "player_name": "Bam Adebayo",
+              "canonical_name": "bam adebayo",
+              "roster_slot": "F",
+              "slot_index": 5,
+              "locked_fp": 46.5,
+              "game_date": "2026-12-03",
+              "locked_at": "2026-12-04T15:57:37.177Z"
+            },
+            "1997": {
+              "player_id": "1997",
+              "player_name": "Daniel Gafford",
+              "canonical_name": "daniel gafford",
+              "roster_slot": "UTIL",
+              "slot_index": 7,
+              "locked_fp": 49.5,
+              "game_date": "2026-12-04",
+              "locked_at": "2026-12-05T15:33:54.479Z"
+            },
+            "2275": {
+              "player_id": "2275",
+              "player_name": "Day'Ron Sharpe",
+              "canonical_name": "day'ron sharpe",
+              "roster_slot": "UTIL",
+              "slot_index": 9,
+              "locked_fp": 23.5,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-03T16:26:20.615Z"
+            },
+            "2289": {
+              "player_id": "2289",
+              "player_name": "Scottie Barnes",
+              "canonical_name": "scottie barnes",
+              "roster_slot": "PF",
+              "slot_index": 4,
+              "locked_fp": 40,
+              "game_date": "2026-12-01",
+              "locked_at": "2026-12-02T15:49:05.069Z"
+            },
+            "2303": {
+              "player_id": "2303",
+              "player_name": "Bones Hyland",
+              "canonical_name": "bones hyland",
+              "roster_slot": "SG",
+              "slot_index": 1,
+              "locked_fp": 27.5,
+              "game_date": "2026-12-01",
+              "locked_at": "2026-12-02T15:48:53.993Z"
+            },
+            "2711": {
+              "player_id": "2711",
+              "player_name": "Tristan da Silva",
+              "canonical_name": "tristan da silva",
+              "roster_slot": "F",
+              "slot_index": 5,
+              "locked_fp": 32,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-03T16:26:34.543Z"
+            }
+          },
+          "archived_at": "2026-12-08T17:49:01.082Z"
         }
       }
     },
@@ -966,98 +987,7 @@
     },
     "1417002266736513024": {
       "schedule_week": 7,
-      "locks": {
-        "1350": {
-          "player_id": "1350",
-          "player_name": "Rudy Gobert",
-          "canonical_name": "rudy gobert",
-          "roster_slot": "C",
-          "slot_index": 8,
-          "locked_fp": 40.09,
-          "game_date": "2026-12-01",
-          "locked_at": "2026-12-02T15:46:45.318Z"
-        },
-        "1648": {
-          "player_id": "1648",
-          "player_name": "Devin Booker",
-          "canonical_name": "devin booker",
-          "roster_slot": "PG",
-          "slot_index": 1,
-          "locked_fp": 57.3,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-03T16:24:35.857Z"
-        },
-        "1739": {
-          "player_id": "1739",
-          "player_name": "Domantas Sabonis",
-          "canonical_name": "domantas sabonis",
-          "roster_slot": "PF",
-          "slot_index": 6,
-          "locked_fp": 48.3,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-03T16:25:19.807Z"
-        },
-        "1945": {
-          "player_id": "1945",
-          "player_name": "Trae Young",
-          "canonical_name": "trae young",
-          "roster_slot": "PG",
-          "slot_index": 0,
-          "locked_fp": 50.3,
-          "game_date": "2026-11-30",
-          "locked_at": "2026-12-01T15:08:08.195Z"
-        },
-        "2136": {
-          "player_id": "2136",
-          "player_name": "Onyeka Okongwu",
-          "canonical_name": "onyeka okongwu",
-          "roster_slot": "PF",
-          "slot_index": 7,
-          "locked_fp": 44.29,
-          "game_date": "2026-12-01",
-          "locked_at": "2026-12-02T15:46:27.020Z"
-        },
-        "2145": {
-          "player_id": "2145",
-          "player_name": "Tre Jones",
-          "canonical_name": "tre jones",
-          "roster_slot": "SF",
-          "slot_index": 5,
-          "locked_fp": 37.54,
-          "game_date": "2026-12-01",
-          "locked_at": "2026-12-02T15:47:16.244Z"
-        },
-        "2299": {
-          "player_id": "2299",
-          "player_name": "Aaron Wiggins",
-          "canonical_name": "aaron wiggins",
-          "roster_slot": "SG",
-          "slot_index": 3,
-          "locked_fp": 39.5,
-          "game_date": "2026-12-04",
-          "locked_at": "2026-12-05T15:32:42.468Z"
-        },
-        "2449": {
-          "player_id": "2449",
-          "player_name": "Dyson Daniels",
-          "canonical_name": "dyson daniels",
-          "roster_slot": "SG",
-          "slot_index": 2,
-          "locked_fp": 41.3,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-03T16:24:48.014Z"
-        },
-        "2577": {
-          "player_id": "2577",
-          "player_name": "Victor Wembanyama",
-          "canonical_name": "victor wembanyama",
-          "roster_slot": "C",
-          "slot_index": 8,
-          "locked_fp": 77.69,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-03T16:24:57.653Z"
-        }
-      },
+      "locks": {},
       "history": {
         "1": {
           "schedule_week": 1,
@@ -1584,73 +1514,108 @@
             }
           },
           "archived_at": "2026-12-01T15:08:08.195Z"
+        },
+        "7": {
+          "schedule_week": 7,
+          "locks": {
+            "1350": {
+              "player_id": "1350",
+              "player_name": "Rudy Gobert",
+              "canonical_name": "rudy gobert",
+              "roster_slot": "C",
+              "slot_index": 8,
+              "locked_fp": 40.09,
+              "game_date": "2026-12-01",
+              "locked_at": "2026-12-02T15:46:45.318Z"
+            },
+            "1648": {
+              "player_id": "1648",
+              "player_name": "Devin Booker",
+              "canonical_name": "devin booker",
+              "roster_slot": "PG",
+              "slot_index": 1,
+              "locked_fp": 57.3,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-03T16:24:35.857Z"
+            },
+            "1739": {
+              "player_id": "1739",
+              "player_name": "Domantas Sabonis",
+              "canonical_name": "domantas sabonis",
+              "roster_slot": "PF",
+              "slot_index": 6,
+              "locked_fp": 48.3,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-03T16:25:19.807Z"
+            },
+            "1945": {
+              "player_id": "1945",
+              "player_name": "Trae Young",
+              "canonical_name": "trae young",
+              "roster_slot": "PG",
+              "slot_index": 0,
+              "locked_fp": 50.3,
+              "game_date": "2026-11-30",
+              "locked_at": "2026-12-01T15:08:08.195Z"
+            },
+            "2136": {
+              "player_id": "2136",
+              "player_name": "Onyeka Okongwu",
+              "canonical_name": "onyeka okongwu",
+              "roster_slot": "PF",
+              "slot_index": 7,
+              "locked_fp": 44.29,
+              "game_date": "2026-12-01",
+              "locked_at": "2026-12-02T15:46:27.020Z"
+            },
+            "2145": {
+              "player_id": "2145",
+              "player_name": "Tre Jones",
+              "canonical_name": "tre jones",
+              "roster_slot": "SF",
+              "slot_index": 5,
+              "locked_fp": 37.54,
+              "game_date": "2026-12-01",
+              "locked_at": "2026-12-02T15:47:16.244Z"
+            },
+            "2299": {
+              "player_id": "2299",
+              "player_name": "Aaron Wiggins",
+              "canonical_name": "aaron wiggins",
+              "roster_slot": "SG",
+              "slot_index": 3,
+              "locked_fp": 39.5,
+              "game_date": "2026-12-04",
+              "locked_at": "2026-12-05T15:32:42.468Z"
+            },
+            "2449": {
+              "player_id": "2449",
+              "player_name": "Dyson Daniels",
+              "canonical_name": "dyson daniels",
+              "roster_slot": "SG",
+              "slot_index": 2,
+              "locked_fp": 41.3,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-03T16:24:48.014Z"
+            },
+            "2577": {
+              "player_id": "2577",
+              "player_name": "Victor Wembanyama",
+              "canonical_name": "victor wembanyama",
+              "roster_slot": "C",
+              "slot_index": 8,
+              "locked_fp": 77.69,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-03T16:24:57.653Z"
+            }
+          },
+          "archived_at": "2026-12-08T17:49:01.082Z"
         }
       }
     },
     "1417213338928078848": {
       "schedule_week": 7,
-      "locks": {
-        "2029": {
-          "player_id": "2029",
-          "player_name": "P.J. Washington",
-          "canonical_name": "p.j. washington",
-          "roster_slot": "SF",
-          "slot_index": 3,
-          "locked_fp": 24.5,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-03T16:30:46.705Z"
-        },
-        "2136": {
-          "player_id": "2136",
-          "player_name": "Onyeka Okongwu",
-          "canonical_name": "onyeka okongwu",
-          "roster_slot": "UTIL",
-          "slot_index": 7,
-          "locked_fp": 28,
-          "game_date": "2026-12-01",
-          "locked_at": "2026-12-02T15:51:18.654Z"
-        },
-        "2313": {
-          "player_id": "2313",
-          "player_name": "Josh Giddey",
-          "canonical_name": "josh giddey",
-          "roster_slot": "PG",
-          "slot_index": 0,
-          "locked_fp": 19,
-          "game_date": "2026-12-03",
-          "locked_at": "2026-12-04T15:58:19.315Z"
-        },
-        "2494": {
-          "player_id": "2494",
-          "player_name": "Julian Champagnie",
-          "canonical_name": "julian champagnie",
-          "roster_slot": "UTIL",
-          "slot_index": 8,
-          "locked_fp": 19,
-          "game_date": "2026-12-04",
-          "locked_at": "2026-12-05T15:35:10.899Z"
-        },
-        "2577": {
-          "player_id": "2577",
-          "player_name": "Victor Wembanyama",
-          "canonical_name": "victor wembanyama",
-          "roster_slot": "C",
-          "slot_index": 6,
-          "locked_fp": 41.5,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-03T16:28:40.528Z"
-        },
-        "2726": {
-          "player_id": "2726",
-          "player_name": "Kel'el Ware",
-          "canonical_name": "kel'el ware",
-          "roster_slot": "UTIL",
-          "slot_index": 7,
-          "locked_fp": 34,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-03T16:28:42.278Z"
-        }
-      },
+      "locks": {},
       "history": {
         "1": {
           "schedule_week": 1,
@@ -2067,93 +2032,78 @@
             }
           },
           "archived_at": "2026-12-01T15:08:08.195Z"
+        },
+        "7": {
+          "schedule_week": 7,
+          "locks": {
+            "2029": {
+              "player_id": "2029",
+              "player_name": "P.J. Washington",
+              "canonical_name": "p.j. washington",
+              "roster_slot": "SF",
+              "slot_index": 3,
+              "locked_fp": 24.5,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-03T16:30:46.705Z"
+            },
+            "2136": {
+              "player_id": "2136",
+              "player_name": "Onyeka Okongwu",
+              "canonical_name": "onyeka okongwu",
+              "roster_slot": "UTIL",
+              "slot_index": 7,
+              "locked_fp": 28,
+              "game_date": "2026-12-01",
+              "locked_at": "2026-12-02T15:51:18.654Z"
+            },
+            "2313": {
+              "player_id": "2313",
+              "player_name": "Josh Giddey",
+              "canonical_name": "josh giddey",
+              "roster_slot": "PG",
+              "slot_index": 0,
+              "locked_fp": 19,
+              "game_date": "2026-12-03",
+              "locked_at": "2026-12-04T15:58:19.315Z"
+            },
+            "2494": {
+              "player_id": "2494",
+              "player_name": "Julian Champagnie",
+              "canonical_name": "julian champagnie",
+              "roster_slot": "UTIL",
+              "slot_index": 8,
+              "locked_fp": 19,
+              "game_date": "2026-12-04",
+              "locked_at": "2026-12-05T15:35:10.899Z"
+            },
+            "2577": {
+              "player_id": "2577",
+              "player_name": "Victor Wembanyama",
+              "canonical_name": "victor wembanyama",
+              "roster_slot": "C",
+              "slot_index": 6,
+              "locked_fp": 41.5,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-03T16:28:40.528Z"
+            },
+            "2726": {
+              "player_id": "2726",
+              "player_name": "Kel'el Ware",
+              "canonical_name": "kel'el ware",
+              "roster_slot": "UTIL",
+              "slot_index": 7,
+              "locked_fp": 34,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-03T16:28:42.278Z"
+            }
+          },
+          "archived_at": "2026-12-08T17:49:01.082Z"
         }
       }
     },
     "1419800258463969280": {
       "schedule_week": 7,
-      "locks": {
-        "1054": {
-          "player_id": "1054",
-          "player_name": "Kyrie Irving",
-          "canonical_name": "kyrie irving",
-          "roster_slot": "SG",
-          "slot_index": 1,
-          "locked_fp": 22.5,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-04T16:00:01.959Z"
-        },
-        "1945": {
-          "player_id": "1945",
-          "player_name": "Trae Young",
-          "canonical_name": "trae young",
-          "roster_slot": "PG",
-          "slot_index": 0,
-          "locked_fp": 28.5,
-          "game_date": "2026-11-30",
-          "locked_at": "2026-12-01T15:12:49.482Z"
-        },
-        "2029": {
-          "player_id": "2029",
-          "player_name": "P.J. Washington",
-          "canonical_name": "p.j. washington",
-          "roster_slot": "UTIL",
-          "slot_index": 7,
-          "locked_fp": 24.5,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-04T15:59:28.710Z"
-        },
-        "2275": {
-          "player_id": "2275",
-          "player_name": "Day'Ron Sharpe",
-          "canonical_name": "day'ron sharpe",
-          "roster_slot": "C",
-          "slot_index": 6,
-          "locked_fp": 21,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-04T15:59:40.946Z"
-        },
-        "2289": {
-          "player_id": "2289",
-          "player_name": "Scottie Barnes",
-          "canonical_name": "scottie barnes",
-          "roster_slot": "SF",
-          "slot_index": 3,
-          "locked_fp": 36.5,
-          "game_date": "2026-12-01",
-          "locked_at": "2026-12-02T15:54:30.426Z"
-        },
-        "2299": {
-          "player_id": "2299",
-          "player_name": "Aaron Wiggins",
-          "canonical_name": "aaron wiggins",
-          "roster_slot": "G",
-          "slot_index": 2,
-          "locked_fp": 22,
-          "game_date": "2026-12-04",
-          "locked_at": "2026-12-05T15:36:16.830Z"
-        },
-        "2752": {
-          "player_id": "2752",
-          "player_name": "Cam Spencer",
-          "canonical_name": "cam spencer",
-          "roster_slot": "F",
-          "slot_index": 5,
-          "locked_fp": 24.5,
-          "game_date": "2026-12-05",
-          "locked_at": "2026-12-06T16:16:34.378Z"
-        },
-        "4751": {
-          "player_id": "4751",
-          "player_name": "Derik Queen",
-          "canonical_name": "derik queen",
-          "roster_slot": "UTIL",
-          "slot_index": 9,
-          "locked_fp": 24,
-          "game_date": "2026-12-02",
-          "locked_at": "2026-12-04T15:59:51.062Z"
-        }
-      },
+      "locks": {},
       "history": {
         "2": {
           "schedule_week": 2,
@@ -2534,6 +2484,92 @@
             }
           },
           "archived_at": "2026-12-01T15:08:08.195Z"
+        },
+        "7": {
+          "schedule_week": 7,
+          "locks": {
+            "1054": {
+              "player_id": "1054",
+              "player_name": "Kyrie Irving",
+              "canonical_name": "kyrie irving",
+              "roster_slot": "SG",
+              "slot_index": 1,
+              "locked_fp": 22.5,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-04T16:00:01.959Z"
+            },
+            "1945": {
+              "player_id": "1945",
+              "player_name": "Trae Young",
+              "canonical_name": "trae young",
+              "roster_slot": "PG",
+              "slot_index": 0,
+              "locked_fp": 28.5,
+              "game_date": "2026-11-30",
+              "locked_at": "2026-12-01T15:12:49.482Z"
+            },
+            "2029": {
+              "player_id": "2029",
+              "player_name": "P.J. Washington",
+              "canonical_name": "p.j. washington",
+              "roster_slot": "UTIL",
+              "slot_index": 7,
+              "locked_fp": 24.5,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-04T15:59:28.710Z"
+            },
+            "2275": {
+              "player_id": "2275",
+              "player_name": "Day'Ron Sharpe",
+              "canonical_name": "day'ron sharpe",
+              "roster_slot": "C",
+              "slot_index": 6,
+              "locked_fp": 21,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-04T15:59:40.946Z"
+            },
+            "2289": {
+              "player_id": "2289",
+              "player_name": "Scottie Barnes",
+              "canonical_name": "scottie barnes",
+              "roster_slot": "SF",
+              "slot_index": 3,
+              "locked_fp": 36.5,
+              "game_date": "2026-12-01",
+              "locked_at": "2026-12-02T15:54:30.426Z"
+            },
+            "2299": {
+              "player_id": "2299",
+              "player_name": "Aaron Wiggins",
+              "canonical_name": "aaron wiggins",
+              "roster_slot": "G",
+              "slot_index": 2,
+              "locked_fp": 22,
+              "game_date": "2026-12-04",
+              "locked_at": "2026-12-05T15:36:16.830Z"
+            },
+            "2752": {
+              "player_id": "2752",
+              "player_name": "Cam Spencer",
+              "canonical_name": "cam spencer",
+              "roster_slot": "F",
+              "slot_index": 5,
+              "locked_fp": 24.5,
+              "game_date": "2026-12-05",
+              "locked_at": "2026-12-06T16:16:34.378Z"
+            },
+            "4751": {
+              "player_id": "4751",
+              "player_name": "Derik Queen",
+              "canonical_name": "derik queen",
+              "roster_slot": "UTIL",
+              "slot_index": 9,
+              "locked_fp": 24,
+              "game_date": "2026-12-02",
+              "locked_at": "2026-12-04T15:59:51.062Z"
+            }
+          },
+          "archived_at": "2026-12-08T17:49:01.082Z"
         }
       }
     }
