@@ -1,10 +1,10 @@
 {
   "mode": "live",
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T15:46:36.599262+00:00",
+  "generated_at": "2026-12-08T17:33:59.386548+00:00",
   "notice": "Daily snapshot from your Mac, with catch-up after wake. Reload checks the published report; manage locks in Sleeper.",
   "refresh_status": "failed",
-  "publication_id": "ac48a2e60edd478190adcb2b72a77f9d",
+  "publication_id": "002e771f5230498fa9f49d2c61a50c80",
   "schema_version": 1,
   "sleeper": {},
   "dataset": {},
@@ -703,7 +703,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -1086,7 +1086,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -1371,7 +1371,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -1629,7 +1629,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -1926,7 +1926,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -2001,7 +2001,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -2255,7 +2255,7 @@
             "C",
             "PF"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -2376,7 +2376,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -2550,7 +2550,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -2684,16 +2684,6 @@
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
-          "player": "Mason Plumlee",
-          "player_id": "203486",
-          "nba_team": "SAC",
-          "positions": [
-            "C"
-          ],
-          "injury_status": null,
-          "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
-        },
-        {
           "player": "Matisse Thybulle",
           "player_id": "1629680",
           "nba_team": "LAL",
@@ -2795,7 +2785,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -3298,7 +3288,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -3514,7 +3504,7 @@
           "positions": [
             "PF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -3913,7 +3903,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -4547,7 +4537,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -7412,7 +7402,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -8861,7 +8851,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -9603,7 +9593,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -11544,7 +11534,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -11765,7 +11755,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -12502,6 +12492,16 @@
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
+          "player": "Mason Plumlee",
+          "player_id": "203486",
+          "nba_team": null,
+          "positions": [
+            "C"
+          ],
+          "injury_status": null,
+          "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
+        },
+        {
           "player": "Matt Coleman",
           "player_id": null,
           "nba_team": null,
@@ -13183,7 +13183,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -14712,7 +14712,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:12.519062+00:00"
         },
         {
@@ -17927,7 +17927,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -18212,7 +18212,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -18502,7 +18502,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -18833,7 +18833,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -18918,7 +18918,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -19182,7 +19182,7 @@
             "C",
             "PF"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -19542,7 +19542,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -19668,16 +19668,6 @@
           "player": "Marvin Bagley III",
           "player_id": "1628963",
           "nba_team": "DEN",
-          "positions": [
-            "C"
-          ],
-          "injury_status": null,
-          "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
-        },
-        {
-          "player": "Mason Plumlee",
-          "player_id": "203486",
-          "nba_team": "SAC",
           "positions": [
             "C"
           ],
@@ -19840,7 +19830,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -20145,7 +20135,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "GTD",
+          "injury_status": null,
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -20411,7 +20401,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -20670,7 +20660,7 @@
           "positions": [
             "PF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -21133,7 +21123,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -21767,7 +21757,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -24621,7 +24611,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -26070,7 +26060,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -26812,7 +26802,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -28753,7 +28743,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -28974,7 +28964,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -29711,6 +29701,16 @@
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
+          "player": "Mason Plumlee",
+          "player_id": "203486",
+          "nba_team": null,
+          "positions": [
+            "C"
+          ],
+          "injury_status": null,
+          "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
+        },
+        {
           "player": "Matt Coleman",
           "player_id": null,
           "nba_team": null,
@@ -30392,7 +30392,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -31921,7 +31921,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:16.037527+00:00"
         },
         {
@@ -34537,7 +34537,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -34843,7 +34843,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -35051,7 +35051,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -35266,7 +35266,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -35594,7 +35594,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -35793,7 +35793,7 @@
             "C",
             "PF"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -36143,16 +36143,6 @@
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
-          "player": "Mason Plumlee",
-          "player_id": "203486",
-          "nba_team": "SAC",
-          "positions": [
-            "C"
-          ],
-          "injury_status": null,
-          "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
-        },
-        {
           "player": "Max Christie",
           "player_id": "1631108",
           "nba_team": "DAL",
@@ -36255,7 +36245,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -36705,7 +36695,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -37296,7 +37286,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -37908,7 +37898,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -40762,7 +40752,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -42200,7 +42190,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -42942,7 +42932,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -44839,7 +44829,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -45060,7 +45050,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -45776,6 +45766,16 @@
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
+          "player": "Mason Plumlee",
+          "player_id": "203486",
+          "nba_team": null,
+          "positions": [
+            "C"
+          ],
+          "injury_status": null,
+          "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
+        },
+        {
           "player": "Matt Coleman",
           "player_id": null,
           "nba_team": null,
@@ -46457,7 +46457,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -47964,7 +47964,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:19.612755+00:00"
         },
         {
@@ -51131,7 +51131,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -51414,7 +51414,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -51704,7 +51704,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -52109,7 +52109,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -52385,7 +52385,7 @@
             "C",
             "PF"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -52713,7 +52713,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -52839,16 +52839,6 @@
           "player": "Marvin Bagley III",
           "player_id": "1628963",
           "nba_team": "DEN",
-          "positions": [
-            "C"
-          ],
-          "injury_status": null,
-          "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
-        },
-        {
-          "player": "Mason Plumlee",
-          "player_id": "203486",
-          "nba_team": "SAC",
           "positions": [
             "C"
           ],
@@ -53022,7 +53012,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -53348,7 +53338,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "GTD",
+          "injury_status": null,
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -53625,7 +53615,7 @@
           "positions": [
             "PG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -54291,7 +54281,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -54925,7 +54915,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -57790,7 +57780,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -59239,7 +59229,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -59981,7 +59971,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -61922,7 +61912,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -62143,7 +62133,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -62880,6 +62870,16 @@
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
+          "player": "Mason Plumlee",
+          "player_id": "203486",
+          "nba_team": null,
+          "positions": [
+            "C"
+          ],
+          "injury_status": null,
+          "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
+        },
+        {
           "player": "Matt Coleman",
           "player_id": null,
           "nba_team": null,
@@ -63561,7 +63561,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -65090,7 +65090,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:23.222804+00:00"
         },
         {
@@ -67862,7 +67862,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
         },
         {
@@ -68110,7 +68110,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": null,
           "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
         },
         {
@@ -68295,7 +68295,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
         },
         {
@@ -68643,16 +68643,6 @@
             "PG"
           ],
           "injury_status": "DTD",
-          "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
-        },
-        {
-          "player": "Mason Plumlee",
-          "player_id": "203486",
-          "nba_team": "SAC",
-          "positions": [
-            "C"
-          ],
-          "injury_status": null,
           "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
         },
         {
@@ -69348,7 +69338,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
         },
         {
@@ -69982,7 +69972,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
         },
         {
@@ -72836,7 +72826,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
         },
         {
@@ -74274,7 +74264,7 @@
             "PG",
             "SG"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
         },
         {
@@ -75016,7 +75006,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": null,
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
         },
         {
@@ -76924,7 +76914,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
         },
         {
@@ -77145,7 +77135,7 @@
             "PF",
             "SF"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
         },
         {
@@ -77871,6 +77861,16 @@
           "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
         },
         {
+          "player": "Mason Plumlee",
+          "player_id": "203486",
+          "nba_team": null,
+          "positions": [
+            "C"
+          ],
+          "injury_status": null,
+          "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
+        },
+        {
           "player": "Matt Coleman",
           "player_id": null,
           "nba_team": null,
@@ -78541,7 +78541,7 @@
           "positions": [
             "C"
           ],
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
         },
         {
@@ -80070,7 +80070,7 @@
             "SF",
             "SG"
           ],
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "ownership_as_of": "2026-12-07T18:12:27.077312+00:00"
         },
         {
@@ -82157,7 +82157,7 @@
       "message": "Scheduled refresh failed. Saved rosters may be out of date; lock and pickup recommendations are withheld. The next scheduled run will try again."
     }
   ],
-  "published_at": "2026-12-08T15:15:21.916499+00:00",
+  "published_at": "2026-12-08T16:46:58.113595+00:00",
   "portraits": [
     "1627749",
     "1628378",
