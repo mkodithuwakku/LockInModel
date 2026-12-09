@@ -1,14 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T17:50:45.923Z",
+  "updated_at": "2026-12-09T16:25:24.376Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
       "locks": {}
     },
     "1415115155703926784": {
-      "schedule_week": 7,
-      "locks": {},
+      "schedule_week": 8,
+      "locks": {
+        "2136": {
+          "player_id": "2136",
+          "player_name": "Onyeka Okongwu",
+          "canonical_name": "onyeka okongwu",
+          "roster_slot": "PF",
+          "slot_index": 3,
+          "locked_fp": 31,
+          "game_date": "2026-12-08",
+          "locked_at": "2026-12-09T16:25:24.376Z"
+        }
+      },
       "history": {
         "1": {
           "schedule_week": 1,
