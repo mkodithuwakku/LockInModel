@@ -1,10 +1,10 @@
 {
   "mode": "live",
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T14:20:30.484525+00:00",
+  "generated_at": "2026-12-09T16:02:58.614227+00:00",
   "notice": "Daily snapshot from your Mac, with catch-up after wake. Reload checks the published report; manage locks in Sleeper.",
   "refresh_status": "failed",
-  "publication_id": "7446f1a9395140a6bd7ed8d804be5e52",
+  "publication_id": "7b23f065f90e49dd9b2924e4dc1e9b44",
   "schema_version": 1,
   "sleeper": {},
   "dataset": {},
@@ -82181,7 +82181,7 @@
       "message": "Scheduled refresh failed. Saved rosters may be out of date; lock and pickup recommendations are withheld. The next scheduled run will try again."
     }
   ],
-  "published_at": "2026-12-09T13:29:40.088388+00:00",
+  "published_at": "2026-12-09T15:31:27.005881+00:00",
   "portraits": [
     "1627749",
     "1628378",
