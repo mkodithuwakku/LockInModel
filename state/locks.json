@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T16:27:49.247Z",
+  "updated_at": "2026-12-09T16:29:37.692Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -358,6 +358,16 @@
     "1415801499308580864": {
       "schedule_week": 8,
       "locks": {
+        "2055": {
+          "player_id": "2055",
+          "player_name": "Nickeil Alexander-Walker",
+          "canonical_name": "nickeil alexander-walker",
+          "roster_slot": "SG",
+          "slot_index": 1,
+          "locked_fp": 28,
+          "game_date": "2026-12-08",
+          "locked_at": "2026-12-09T16:29:37.692Z"
+        },
         "2289": {
           "player_id": "2289",
           "player_name": "Scottie Barnes",
