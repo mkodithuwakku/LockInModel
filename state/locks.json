@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T17:09:07.071Z",
+  "updated_at": "2026-12-09T17:09:14.483Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1656,8 +1656,19 @@
       }
     },
     "1417213338928078848": {
-      "schedule_week": 7,
-      "locks": {},
+      "schedule_week": 8,
+      "locks": {
+        "2752": {
+          "player_id": "2752",
+          "player_name": "Cam Spencer",
+          "canonical_name": "cam spencer",
+          "roster_slot": "SG",
+          "slot_index": 1,
+          "locked_fp": 23,
+          "game_date": "2026-12-08",
+          "locked_at": "2026-12-09T17:09:14.483Z"
+        }
+      },
       "history": {
         "1": {
           "schedule_week": 1,
