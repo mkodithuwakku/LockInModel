@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T17:09:14.483Z",
+  "updated_at": "2026-12-09T17:09:16.845Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1658,6 +1658,16 @@
     "1417213338928078848": {
       "schedule_week": 8,
       "locks": {
+        "2136": {
+          "player_id": "2136",
+          "player_name": "Onyeka Okongwu",
+          "canonical_name": "onyeka okongwu",
+          "roster_slot": "PF",
+          "slot_index": 4,
+          "locked_fp": 31,
+          "game_date": "2026-12-08",
+          "locked_at": "2026-12-09T17:09:16.845Z"
+        },
         "2752": {
           "player_id": "2752",
           "player_name": "Cam Spencer",
