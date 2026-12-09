@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T16:29:37.692Z",
+  "updated_at": "2026-12-09T17:08:44.890Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1017,7 +1017,7 @@
           "slot_index": 7,
           "locked_fp": 51.25,
           "game_date": "2026-12-08",
-          "locked_at": "2026-12-09T16:27:47.097Z"
+          "locked_at": "2026-12-09T17:08:44.890Z"
         },
         "2577": {
           "player_id": "2577",
