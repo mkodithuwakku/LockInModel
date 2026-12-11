@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T15:28:25.031Z",
+  "updated_at": "2026-12-11T15:28:37.907Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1038,6 +1038,16 @@
           "locked_fp": 51.25,
           "game_date": "2026-12-08",
           "locked_at": "2026-12-09T17:08:44.890Z"
+        },
+        "2441": {
+          "player_id": "2441",
+          "player_name": "Walker Kessler",
+          "canonical_name": "walker kessler",
+          "roster_slot": "UTIL",
+          "slot_index": 10,
+          "locked_fp": 45.01,
+          "game_date": "2026-12-10",
+          "locked_at": "2026-12-11T15:28:37.907Z"
         },
         "2577": {
           "player_id": "2577",
