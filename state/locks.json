@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T15:28:37.907Z",
+  "updated_at": "2026-12-11T15:29:45.978Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -368,6 +368,16 @@
     "1415801499308580864": {
       "schedule_week": 8,
       "locks": {
+        "1846": {
+          "player_id": "1846",
+          "player_name": "Bam Adebayo",
+          "canonical_name": "bam adebayo",
+          "roster_slot": "F",
+          "slot_index": 5,
+          "locked_fp": 41.5,
+          "game_date": "2026-12-10",
+          "locked_at": "2026-12-11T15:29:45.978Z"
+        },
         "2055": {
           "player_id": "2055",
           "player_name": "Nickeil Alexander-Walker",
