@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T15:36:44.097Z",
+  "updated_at": "2026-12-11T15:37:01.253Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2296,6 +2296,16 @@
           "locked_fp": 44.5,
           "game_date": "2026-12-07",
           "locked_at": "2026-12-08T17:50:45.923Z"
+        },
+        "2580": {
+          "player_id": "2580",
+          "player_name": "Keyonte George",
+          "canonical_name": "keyonte george",
+          "roster_slot": "UTIL",
+          "slot_index": 9,
+          "locked_fp": 31,
+          "game_date": "2026-12-10",
+          "locked_at": "2026-12-11T15:37:01.253Z"
         },
         "2752": {
           "player_id": "2752",
