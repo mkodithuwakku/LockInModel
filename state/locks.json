@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T15:35:27.781Z",
+  "updated_at": "2026-12-11T15:36:44.097Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2277,6 +2277,16 @@
     "1419800258463969280": {
       "schedule_week": 8,
       "locks": {
+        "1945": {
+          "player_id": "1945",
+          "player_name": "Trae Young",
+          "canonical_name": "trae young",
+          "roster_slot": "PG",
+          "slot_index": 0,
+          "locked_fp": 37.5,
+          "game_date": "2026-12-10",
+          "locked_at": "2026-12-11T15:36:44.097Z"
+        },
         "2289": {
           "player_id": "2289",
           "player_name": "Scottie Barnes",
