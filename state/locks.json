@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T16:32:48.697Z",
+  "updated_at": "2026-12-13T16:36:03.101Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -457,6 +457,16 @@
           "locked_fp": 52.5,
           "game_date": "2026-12-07",
           "locked_at": "2026-12-08T17:49:01.082Z"
+        },
+        "2303": {
+          "player_id": "2303",
+          "player_name": "Bones Hyland",
+          "canonical_name": "bones hyland",
+          "roster_slot": "PG",
+          "slot_index": 0,
+          "locked_fp": 29.5,
+          "game_date": "2026-12-12",
+          "locked_at": "2026-12-13T16:36:03.101Z"
         }
       },
       "history": {
