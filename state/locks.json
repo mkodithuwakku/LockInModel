@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T16:30:15.263Z",
+  "updated_at": "2026-12-13T16:30:16.842Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -38,6 +38,16 @@
           "locked_fp": 17,
           "game_date": "2026-12-12",
           "locked_at": "2026-12-13T16:30:15.263Z"
+        },
+        "2480": {
+          "player_id": "2480",
+          "player_name": "Nikola Jović",
+          "canonical_name": "nikola jovic",
+          "roster_slot": "SF",
+          "slot_index": 2,
+          "locked_fp": 10,
+          "game_date": "2026-12-12",
+          "locked_at": "2026-12-13T16:30:16.842Z"
         }
       },
       "history": {
