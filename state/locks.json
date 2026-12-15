@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:57:08.190Z",
+  "updated_at": "2026-12-15T13:57:20.444Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -414,6 +414,16 @@
     "1415801499308580864": {
       "schedule_week": 9,
       "locks": {
+        "1997": {
+          "player_id": "1997",
+          "player_name": "Daniel Gafford",
+          "canonical_name": "daniel gafford",
+          "roster_slot": "UTIL",
+          "slot_index": 7,
+          "locked_fp": 34.5,
+          "game_date": "2026-12-14",
+          "locked_at": "2026-12-15T13:57:20.444Z"
+        },
         "2303": {
           "player_id": "2303",
           "player_name": "Bones Hyland",
