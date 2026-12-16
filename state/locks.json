@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:37:22.532Z",
+  "updated_at": "2026-12-16T18:43:46.676Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2438,8 +2438,19 @@
       }
     },
     "1419800258463969280": {
-      "schedule_week": 8,
-      "locks": {},
+      "schedule_week": 9,
+      "locks": {
+        "1845": {
+          "player_id": "1845",
+          "player_name": "Donovan Mitchell",
+          "canonical_name": "donovan mitchell",
+          "roster_slot": "PG",
+          "slot_index": 0,
+          "locked_fp": 29.5,
+          "game_date": "2026-12-15",
+          "locked_at": "2026-12-16T18:43:46.676Z"
+        }
+      },
       "history": {
         "2": {
           "schedule_week": 2,
