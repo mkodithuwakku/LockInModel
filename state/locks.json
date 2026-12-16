@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:57:20.444Z",
+  "updated_at": "2026-12-16T18:37:22.532Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1151,6 +1151,16 @@
     "1417002266736513024": {
       "schedule_week": 9,
       "locks": {
+        "2441": {
+          "player_id": "2441",
+          "player_name": "Walker Kessler",
+          "canonical_name": "walker kessler",
+          "roster_slot": "UTIL",
+          "slot_index": 10,
+          "locked_fp": 45.43,
+          "game_date": "2026-12-14",
+          "locked_at": "2026-12-16T18:37:22.532Z"
+        },
         "2449": {
           "player_id": "2449",
           "player_name": "Dyson Daniels",
