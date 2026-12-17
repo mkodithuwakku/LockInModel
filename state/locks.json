@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:43:46.676Z",
+  "updated_at": "2026-12-17T15:55:58.029Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1151,6 +1151,16 @@
     "1417002266736513024": {
       "schedule_week": 9,
       "locks": {
+        "1648": {
+          "player_id": "1648",
+          "player_name": "Devin Booker",
+          "canonical_name": "devin booker",
+          "roster_slot": "PG",
+          "slot_index": 0,
+          "locked_fp": 75.02,
+          "game_date": "2026-12-16",
+          "locked_at": "2026-12-17T15:55:58.029Z"
+        },
         "2441": {
           "player_id": "2441",
           "player_name": "Walker Kessler",
