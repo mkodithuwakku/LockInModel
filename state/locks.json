@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T15:57:08.312Z",
+  "updated_at": "2026-12-17T15:57:57.504Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1894,8 +1894,19 @@
       }
     },
     "1417213338928078848": {
-      "schedule_week": 8,
-      "locks": {},
+      "schedule_week": 9,
+      "locks": {
+        "2577": {
+          "player_id": "2577",
+          "player_name": "Victor Wembanyama",
+          "canonical_name": "victor wembanyama",
+          "roster_slot": "C",
+          "slot_index": 6,
+          "locked_fp": 48,
+          "game_date": "2026-12-16",
+          "locked_at": "2026-12-17T15:57:57.504Z"
+        }
+      },
       "history": {
         "1": {
           "schedule_week": 1,
