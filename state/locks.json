@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T15:59:44.368Z",
+  "updated_at": "2026-12-18T13:36:05.572Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -9,6 +9,16 @@
     "1415115155703926784": {
       "schedule_week": 9,
       "locks": {
+        "2136": {
+          "player_id": "2136",
+          "player_name": "Onyeka Okongwu",
+          "canonical_name": "onyeka okongwu",
+          "roster_slot": "PF",
+          "slot_index": 3,
+          "locked_fp": 29,
+          "game_date": "2026-12-17",
+          "locked_at": "2026-12-18T13:36:05.572Z"
+        },
         "2449": {
           "player_id": "2449",
           "player_name": "Dyson Daniels",
