@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T15:59:17.968Z",
+  "updated_at": "2026-12-19T15:59:19.143Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2006,6 +2006,16 @@
     "1417213338928078848": {
       "schedule_week": 9,
       "locks": {
+        "1739": {
+          "player_id": "1739",
+          "player_name": "Domantas Sabonis",
+          "canonical_name": "domantas sabonis",
+          "roster_slot": "F",
+          "slot_index": 5,
+          "locked_fp": 36,
+          "game_date": "2026-12-18",
+          "locked_at": "2026-12-19T15:59:19.143Z"
+        },
         "2055": {
           "player_id": "2055",
           "player_name": "Nickeil Alexander-Walker",
