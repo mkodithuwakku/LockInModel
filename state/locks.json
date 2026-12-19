@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:00:48.762Z",
+  "updated_at": "2026-12-19T16:01:03.297Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2670,6 +2670,16 @@
           "locked_fp": 20.5,
           "game_date": "2026-12-18",
           "locked_at": "2026-12-19T16:00:48.762Z"
+        },
+        "1945": {
+          "player_id": "1945",
+          "player_name": "Trae Young",
+          "canonical_name": "trae young",
+          "roster_slot": "PG",
+          "slot_index": 0,
+          "locked_fp": 21.5,
+          "game_date": "2026-12-18",
+          "locked_at": "2026-12-19T16:01:03.297Z"
         },
         "2275": {
           "player_id": "2275",
