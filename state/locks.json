@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T13:40:44.909Z",
+  "updated_at": "2026-12-19T15:54:33.875Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -9,6 +9,16 @@
     "1415115155703926784": {
       "schedule_week": 9,
       "locks": {
+        "1487": {
+          "player_id": "1487",
+          "player_name": "Tobias Harris",
+          "canonical_name": "tobias harris",
+          "roster_slot": "UTIL",
+          "slot_index": 5,
+          "locked_fp": 20,
+          "game_date": "2026-12-18",
+          "locked_at": "2026-12-19T15:54:33.875Z"
+        },
         "2136": {
           "player_id": "2136",
           "player_name": "Onyeka Okongwu",
