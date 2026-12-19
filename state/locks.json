@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T15:59:19.143Z",
+  "updated_at": "2026-12-19T15:59:30.832Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2065,6 +2065,16 @@
           "locked_fp": 48,
           "game_date": "2026-12-16",
           "locked_at": "2026-12-17T15:57:57.504Z"
+        },
+        "2726": {
+          "player_id": "2726",
+          "player_name": "Kel'el Ware",
+          "canonical_name": "kel'el ware",
+          "roster_slot": "UTIL",
+          "slot_index": 8,
+          "locked_fp": 22,
+          "game_date": "2026-12-18",
+          "locked_at": "2026-12-19T15:59:30.832Z"
         },
         "2752": {
           "player_id": "2752",
