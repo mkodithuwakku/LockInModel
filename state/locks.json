@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T15:57:53.148Z",
+  "updated_at": "2026-12-19T15:57:56.404Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -443,6 +443,16 @@
           "locked_fp": 27.5,
           "game_date": "2026-12-18",
           "locked_at": "2026-12-19T15:57:51.698Z"
+        },
+        "1846": {
+          "player_id": "1846",
+          "player_name": "Bam Adebayo",
+          "canonical_name": "bam adebayo",
+          "roster_slot": "PF",
+          "slot_index": 4,
+          "locked_fp": 34,
+          "game_date": "2026-12-18",
+          "locked_at": "2026-12-19T15:57:56.404Z"
         },
         "1913": {
           "player_id": "1913",
