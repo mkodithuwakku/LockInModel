@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T14:16:44.123Z",
+  "updated_at": "2026-12-20T14:19:08.865Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -523,6 +523,16 @@
           "locked_fp": 32,
           "game_date": "2026-12-14",
           "locked_at": "2026-12-15T13:57:08.190Z"
+        },
+        "2711": {
+          "player_id": "2711",
+          "player_name": "Tristan da Silva",
+          "canonical_name": "tristan da silva",
+          "roster_slot": "UTIL",
+          "slot_index": 8,
+          "locked_fp": 19,
+          "game_date": "2026-12-19",
+          "locked_at": "2026-12-20T14:19:08.865Z"
         }
       },
       "history": {
