@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T14:19:08.865Z",
+  "updated_at": "2026-12-20T14:19:11.569Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -503,6 +503,16 @@
           "locked_fp": 31,
           "game_date": "2026-12-17",
           "locked_at": "2026-12-18T13:39:15.267Z"
+        },
+        "2233": {
+          "player_id": "2233",
+          "player_name": "Naji Marshall",
+          "canonical_name": "naji marshall",
+          "roster_slot": "F",
+          "slot_index": 5,
+          "locked_fp": 17.5,
+          "game_date": "2026-12-19",
+          "locked_at": "2026-12-20T14:19:11.569Z"
         },
         "2275": {
           "player_id": "2275",
