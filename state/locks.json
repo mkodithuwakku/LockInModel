@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:01:03.297Z",
+  "updated_at": "2026-12-20T14:15:26.216Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -18,6 +18,16 @@
           "locked_fp": 20,
           "game_date": "2026-12-18",
           "locked_at": "2026-12-19T15:54:33.875Z"
+        },
+        "2028": {
+          "player_id": "2028",
+          "player_name": "Caleb Martin",
+          "canonical_name": "caleb martin",
+          "roster_slot": "SG",
+          "slot_index": 1,
+          "locked_fp": 18,
+          "game_date": "2026-12-19",
+          "locked_at": "2026-12-20T14:15:26.216Z"
         },
         "2136": {
           "player_id": "2136",
