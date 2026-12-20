@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T14:15:28.064Z",
+  "updated_at": "2026-12-20T14:16:44.123Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1290,6 +1290,16 @@
           "locked_fp": 43.37,
           "game_date": "2026-12-17",
           "locked_at": "2026-12-18T13:37:40.467Z"
+        },
+        "2145": {
+          "player_id": "2145",
+          "player_name": "Tre Jones",
+          "canonical_name": "tre jones",
+          "roster_slot": "PG",
+          "slot_index": 1,
+          "locked_fp": 40.74,
+          "game_date": "2026-12-19",
+          "locked_at": "2026-12-20T14:16:44.123Z"
         },
         "2441": {
           "player_id": "2441",
