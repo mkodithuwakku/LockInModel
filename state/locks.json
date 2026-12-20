@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T14:15:26.216Z",
+  "updated_at": "2026-12-20T14:15:28.064Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -38,6 +38,16 @@
           "locked_fp": 29,
           "game_date": "2026-12-17",
           "locked_at": "2026-12-18T13:36:05.572Z"
+        },
+        "2317": {
+          "player_id": "2317",
+          "player_name": "Jock Landale",
+          "canonical_name": "jock landale",
+          "roster_slot": "C",
+          "slot_index": 4,
+          "locked_fp": 15.5,
+          "game_date": "2026-12-19",
+          "locked_at": "2026-12-20T14:15:28.064Z"
         },
         "2449": {
           "player_id": "2449",
