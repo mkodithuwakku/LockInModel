@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T14:19:11.569Z",
+  "updated_at": "2026-12-20T14:20:15.638Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2701,6 +2701,16 @@
     "1419800258463969280": {
       "schedule_week": 9,
       "locks": {
+        "1265": {
+          "player_id": "1265",
+          "player_name": "Jrue Holiday",
+          "canonical_name": "jrue holiday",
+          "roster_slot": "SG",
+          "slot_index": 1,
+          "locked_fp": 19,
+          "game_date": "2026-12-19",
+          "locked_at": "2026-12-20T14:20:15.638Z"
+        },
         "1845": {
           "player_id": "1845",
           "player_name": "Donovan Mitchell",
