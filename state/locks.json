@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T12:48:24.840Z",
+  "updated_at": "2026-12-22T12:50:50.011Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2090,8 +2090,19 @@
       }
     },
     "1417213338928078848": {
-      "schedule_week": 9,
-      "locks": {},
+      "schedule_week": 10,
+      "locks": {
+        "2313": {
+          "player_id": "2313",
+          "player_name": "Josh Giddey",
+          "canonical_name": "josh giddey",
+          "roster_slot": "G",
+          "slot_index": 2,
+          "locked_fp": 36,
+          "game_date": "2026-12-21",
+          "locked_at": "2026-12-22T12:50:50.011Z"
+        }
+      },
       "history": {
         "1": {
           "schedule_week": 1,
