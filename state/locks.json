@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T12:50:50.011Z",
+  "updated_at": "2026-12-22T12:51:43.381Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2751,8 +2751,19 @@
       }
     },
     "1419800258463969280": {
-      "schedule_week": 9,
-      "locks": {},
+      "schedule_week": 10,
+      "locks": {
+        "1787": {
+          "player_id": "1787",
+          "player_name": "Jarrett Allen",
+          "canonical_name": "jarrett allen",
+          "roster_slot": "UTIL",
+          "slot_index": 7,
+          "locked_fp": 26.5,
+          "game_date": "2026-12-21",
+          "locked_at": "2026-12-22T12:51:43.381Z"
+        }
+      },
       "history": {
         "2": {
           "schedule_week": 2,
