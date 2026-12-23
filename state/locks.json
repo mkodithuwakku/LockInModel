@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T22:52:09.007Z",
+  "updated_at": "2026-12-23T22:54:57.379Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2132,6 +2132,16 @@
     "1417213338928078848": {
       "schedule_week": 10,
       "locks": {
+        "1997": {
+          "player_id": "1997",
+          "player_name": "Daniel Gafford",
+          "canonical_name": "daniel gafford",
+          "roster_slot": "C",
+          "slot_index": 6,
+          "locked_fp": 28,
+          "game_date": "2026-12-22",
+          "locked_at": "2026-12-23T22:54:57.379Z"
+        },
         "2313": {
           "player_id": "2313",
           "player_name": "Josh Giddey",
