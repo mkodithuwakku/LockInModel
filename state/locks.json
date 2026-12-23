@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T22:52:07.173Z",
+  "updated_at": "2026-12-23T22:52:09.007Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1310,6 +1310,16 @@
           "locked_fp": 42.05,
           "game_date": "2026-12-21",
           "locked_at": "2026-12-23T22:51:51.702Z"
+        },
+        "1997": {
+          "player_id": "1997",
+          "player_name": "Daniel Gafford",
+          "canonical_name": "daniel gafford",
+          "roster_slot": "UTIL",
+          "slot_index": 9,
+          "locked_fp": 45.19,
+          "game_date": "2026-12-22",
+          "locked_at": "2026-12-23T22:52:09.007Z"
         },
         "2441": {
           "player_id": "2441",
