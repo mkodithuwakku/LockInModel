@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T16:19:29.405Z",
+  "updated_at": "2026-12-24T16:19:31.292Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -9,6 +9,16 @@
     "1415115155703926784": {
       "schedule_week": 10,
       "locks": {
+        "2028": {
+          "player_id": "2028",
+          "player_name": "Caleb Martin",
+          "canonical_name": "caleb martin",
+          "roster_slot": "SG",
+          "slot_index": 1,
+          "locked_fp": 22,
+          "game_date": "2026-12-23",
+          "locked_at": "2026-12-24T16:19:31.292Z"
+        },
         "2095": {
           "player_id": "2095",
           "player_name": "Luguentz Dort",
