@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:40:31.595Z",
+  "updated_at": "2026-12-27T17:40:36.078Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1333,6 +1333,16 @@
     "1417002266736513024": {
       "schedule_week": 10,
       "locks": {
+        "1265": {
+          "player_id": "1265",
+          "player_name": "Jrue Holiday",
+          "canonical_name": "jrue holiday",
+          "roster_slot": "SG",
+          "slot_index": 2,
+          "locked_fp": 38.19,
+          "game_date": "2026-12-26",
+          "locked_at": "2026-12-27T17:40:36.078Z"
+        },
         "1350": {
           "player_id": "1350",
           "player_name": "Rudy Gobert",
