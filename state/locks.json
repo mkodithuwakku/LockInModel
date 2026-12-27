@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T18:09:51.481Z",
+  "updated_at": "2026-12-27T18:10:21.882Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2984,6 +2984,16 @@
           "locked_fp": 26,
           "game_date": "2026-12-21",
           "locked_at": "2026-12-22T12:52:12.705Z"
+        },
+        "1265": {
+          "player_id": "1265",
+          "player_name": "Jrue Holiday",
+          "canonical_name": "jrue holiday",
+          "roster_slot": "F",
+          "slot_index": 5,
+          "locked_fp": 22.5,
+          "game_date": "2026-12-26",
+          "locked_at": "2026-12-27T18:10:21.882Z"
         },
         "1787": {
           "player_id": "1787",
