@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:41:19.224Z",
+  "updated_at": "2026-12-27T17:41:33.310Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -519,6 +519,16 @@
           "locked_fp": 32.5,
           "game_date": "2026-12-23",
           "locked_at": "2026-12-24T16:20:26.994Z"
+        },
+        "1883": {
+          "player_id": "1883",
+          "player_name": "Wendell Carter Jr.",
+          "canonical_name": "wendell carter",
+          "roster_slot": "F",
+          "slot_index": 5,
+          "locked_fp": 28,
+          "game_date": "2026-12-26",
+          "locked_at": "2026-12-27T17:41:33.310Z"
         },
         "2055": {
           "player_id": "2055",
