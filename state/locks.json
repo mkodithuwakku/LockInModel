@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T18:10:21.882Z",
+  "updated_at": "2026-12-27T18:10:29.823Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -3004,6 +3004,16 @@
           "locked_fp": 26.5,
           "game_date": "2026-12-21",
           "locked_at": "2026-12-22T12:51:43.381Z"
+        },
+        "1913": {
+          "player_id": "1913",
+          "player_name": "Miles Bridges",
+          "canonical_name": "miles bridges",
+          "roster_slot": "PF",
+          "slot_index": 4,
+          "locked_fp": 20,
+          "game_date": "2026-12-26",
+          "locked_at": "2026-12-27T18:10:29.823Z"
         },
         "1945": {
           "player_id": "1945",
