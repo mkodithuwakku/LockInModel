@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T17:53:00.153Z",
+  "updated_at": "2026-12-30T17:56:18.100Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2318,8 +2318,19 @@
       }
     },
     "1417213338928078848": {
-      "schedule_week": 10,
-      "locks": {},
+      "schedule_week": 11,
+      "locks": {
+        "2055": {
+          "player_id": "2055",
+          "player_name": "Nickeil Alexander-Walker",
+          "canonical_name": "nickeil alexander-walker",
+          "roster_slot": "UTIL",
+          "slot_index": 8,
+          "locked_fp": 28,
+          "game_date": "2026-12-29",
+          "locked_at": "2026-12-30T17:56:18.100Z"
+        }
+      },
       "history": {
         "1": {
           "schedule_week": 1,
