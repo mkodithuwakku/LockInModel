@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T17:52:42.080Z",
+  "updated_at": "2026-12-30T17:52:49.786Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1373,6 +1373,16 @@
     "1417002266736513024": {
       "schedule_week": 11,
       "locks": {
+        "1265": {
+          "player_id": "1265",
+          "player_name": "Jrue Holiday",
+          "canonical_name": "jrue holiday",
+          "roster_slot": "SG",
+          "slot_index": 2,
+          "locked_fp": 41.43,
+          "game_date": "2026-12-29",
+          "locked_at": "2026-12-30T17:52:49.786Z"
+        },
         "1913": {
           "player_id": "1913",
           "player_name": "Miles Bridges",
