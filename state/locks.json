@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T17:52:40.591Z",
+  "updated_at": "2026-12-30T17:52:42.080Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1373,6 +1373,16 @@
     "1417002266736513024": {
       "schedule_week": 11,
       "locks": {
+        "1913": {
+          "player_id": "1913",
+          "player_name": "Miles Bridges",
+          "canonical_name": "miles bridges",
+          "roster_slot": "SF",
+          "slot_index": 4,
+          "locked_fp": 47.05,
+          "game_date": "2026-12-28",
+          "locked_at": "2026-12-30T17:52:42.080Z"
+        },
         "2449": {
           "player_id": "2449",
           "player_name": "Dyson Daniels",
