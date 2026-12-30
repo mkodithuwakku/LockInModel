@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T17:52:49.786Z",
+  "updated_at": "2026-12-30T17:53:00.153Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1382,6 +1382,16 @@
           "locked_fp": 41.43,
           "game_date": "2026-12-29",
           "locked_at": "2026-12-30T17:52:49.786Z"
+        },
+        "1350": {
+          "player_id": "1350",
+          "player_name": "Rudy Gobert",
+          "canonical_name": "rudy gobert",
+          "roster_slot": "UTIL",
+          "slot_index": 10,
+          "locked_fp": 66.78,
+          "game_date": "2026-12-28",
+          "locked_at": "2026-12-30T17:53:00.153Z"
         },
         "1913": {
           "player_id": "1913",
