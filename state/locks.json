@@ -1,14 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T17:56:18.100Z",
+  "updated_at": "2026-12-31T18:09:11.311Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
       "locks": {}
     },
     "1415115155703926784": {
-      "schedule_week": 10,
-      "locks": {},
+      "schedule_week": 11,
+      "locks": {
+        "1907": {
+          "player_id": "1907",
+          "player_name": "Svi Mykhailiuk",
+          "canonical_name": "svi mykhailiuk",
+          "roster_slot": "SG",
+          "slot_index": 1,
+          "locked_fp": 25,
+          "game_date": "2026-12-30",
+          "locked_at": "2026-12-31T18:09:11.311Z"
+        }
+      },
       "history": {
         "1": {
           "schedule_week": 1,
