@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T18:09:11.311Z",
+  "updated_at": "2026-12-31T18:10:57.042Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -2331,6 +2331,16 @@
     "1417213338928078848": {
       "schedule_week": 11,
       "locks": {
+        "1752": {
+          "player_id": "1752",
+          "player_name": "Lauri Markkanen",
+          "canonical_name": "lauri markkanen",
+          "roster_slot": "UTIL",
+          "slot_index": 7,
+          "locked_fp": 24.5,
+          "game_date": "2026-12-30",
+          "locked_at": "2026-12-31T18:10:57.042Z"
+        },
         "2055": {
           "player_id": "2055",
           "player_name": "Nickeil Alexander-Walker",
