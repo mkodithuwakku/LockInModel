@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T18:13:06.519Z",
+  "updated_at": "2027-01-02T00:37:05.395Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -3088,6 +3088,16 @@
           "locked_fp": 31.5,
           "game_date": "2026-12-30",
           "locked_at": "2026-12-31T18:13:04.933Z"
+        },
+        "2275": {
+          "player_id": "2275",
+          "player_name": "Day'Ron Sharpe",
+          "canonical_name": "day'ron sharpe",
+          "roster_slot": "UTIL",
+          "slot_index": 7,
+          "locked_fp": 23.5,
+          "game_date": "2026-12-31",
+          "locked_at": "2027-01-02T00:37:05.395Z"
         },
         "4751": {
           "player_id": "4751",
