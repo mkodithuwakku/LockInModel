@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T00:38:13.999Z",
+  "updated_at": "2027-01-02T00:39:48.950Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -1424,6 +1424,16 @@
           "locked_fp": 66.78,
           "game_date": "2026-12-28",
           "locked_at": "2026-12-30T17:53:00.153Z"
+        },
+        "1648": {
+          "player_id": "1648",
+          "player_name": "Devin Booker",
+          "canonical_name": "devin booker",
+          "roster_slot": "PG",
+          "slot_index": 0,
+          "locked_fp": 70.66,
+          "game_date": "2026-12-31",
+          "locked_at": "2027-01-02T00:39:48.950Z"
         },
         "1913": {
           "player_id": "1913",
