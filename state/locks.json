@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T00:37:06.808Z",
+  "updated_at": "2027-01-02T00:38:13.999Z",
   "leagues": {
     "0": {
       "schedule_week": 99,
@@ -18,6 +18,16 @@
           "locked_fp": 25,
           "game_date": "2026-12-30",
           "locked_at": "2026-12-31T18:09:11.311Z"
+        },
+        "2449": {
+          "player_id": "2449",
+          "player_name": "Dyson Daniels",
+          "canonical_name": "dyson daniels",
+          "roster_slot": "PG",
+          "slot_index": 0,
+          "locked_fp": 34,
+          "game_date": "2026-12-31",
+          "locked_at": "2027-01-02T00:38:13.999Z"
         }
       },
       "history": {
